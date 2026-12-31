@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="apps/desktop/assets/icon/icon-1024.png" alt="Veiora" height="96">
+  <img src="apps/desktop/assets/brand/veiora-lockup.png" alt="Veiora" height="160">
 </p>
 
 <h2 align="center">Veiora Desktop</h2>
