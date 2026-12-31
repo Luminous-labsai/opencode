@@ -1,0 +1,31 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Default model: Veiora served over any OpenAI-compatible API (vLLM, llama.cpp, Colab L4/A100, Kaggle)
+  "model": "veiora/veiora-v1",
+  "providers": {
+    "veiora": {
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "{env:VEIORA_BASE_URL}"
+      },
+      "env": ["VEIORA_API_KEY"],
+      "models": {
+        "veiora-v1": {
+          "name": "Veiora v1 (Luminous Labs Intelligence)"
+        }
+      }
+    }
+  },
+  // Lean 3-tool MCP server wrapping Luminous-Labs/Veiora-RAG-v1 + invariants + headless Blender
+  "mcp": {
+    "veiora-tools": {
+      "type": "local",
+      "command": ["python", "./veiora/veiora_rag_mcp.py"],
+      "enabled": true,
+      "environment": {
+        "HF_TOKEN": "{env:HF_TOKEN}",
+        "VEIORA_RAG_REPO": "Luminous-Labs/Veiora-RAG-v1"
+      }
+    }
+  }
+}
