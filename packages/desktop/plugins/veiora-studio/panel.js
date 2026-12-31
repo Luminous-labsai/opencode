@@ -1,5 +1,5 @@
-// Lazily loaded UI panel for Veiora Studio.
-// Uses strictly verified core @opencode/ui primitives for maximum 1.x compatibility.
+// Lazily loaded UI panel for Veiora Studio (Luminous Labs Intelligence).
+// Strictly matches verified opencode.d.ts signatures & theme tokens.
 
 const ui = require("@opencode/ui");
 
@@ -35,13 +35,13 @@ function sectionTitle(label) {
 
 function renderCard(children) {
     return ui.box(
-        ui.col(children, { gap: 4 }),
-        { padding: 10, radius: 8, background: "surface-raised", border: "border-subtle" }
+        { pad: 10, radius: 8, fill: "surface-1", border: "border-weak", borderWidth: 1, gap: 4 },
+        children
     );
 }
 
 exports.render = function (_view, props) {
-    const sid = props && props.sessionId ? props.sessionId : "No active session";
+    const sid = props && props.sessionId ? String(props.sessionId) : "No active session";
 
     const stackCard = renderCard([
         ui.text("VEIORA STUDIO", { size: 16, weight: "semibold", color: "text-strong" }),
@@ -62,7 +62,7 @@ exports.render = function (_view, props) {
     const promptRows = QUICK_PROMPTS.map((item) =>
         renderCard([
             ui.text(item[0], { size: 12, weight: "semibold", color: "text-strong" }),
-            ui.code(item[1]),
+            ui.code({ content: item[1] }),
         ])
     );
 
@@ -74,16 +74,16 @@ exports.render = function (_view, props) {
     ]);
 
     return ui.col(
+        { gap: 12, pad: 14 },
         [
             stackCard,
             sectionTitle("SPECIALIST AGENTS"),
-            ui.col(agentRows, { gap: 6 }),
+            ui.col({ gap: 6 }, agentRows),
             sectionTitle("CORE INVARIANTS"),
             ruleCard,
             sectionTitle("QUICK-START PROMPTS (COPY TO COMPOSER)"),
-            ui.col(promptRows, { gap: 6 }),
+            ui.col({ gap: 6 }, promptRows),
             ui.text("Shortcut: Mod+Shift+V  |  Slash: /veiora", { size: 11, color: "text-muted" }),
-        ],
-        { gap: 12, padding: 14 }
+        ]
     );
 };
