@@ -1,5 +1,5 @@
 {
- "name": "OpenCode",
+ "name": "Veiora",
  "blend": {
   "mode": "srgb",
   "over": "background-bg-base"
@@ -17,7 +17,7 @@
   "grey-900": "#2e2e2eff",
   "grey-1000": "#242424ff",
   "grey-1100": "#161616ff",
-  "grey-1200": "#080808ff",
+  "grey-1200": "#0a0a0cff",
   "alpha-dark-100": "#000000ff",
   "alpha-dark-90": "#000000e5",
   "alpha-dark-80": "#000000cc",

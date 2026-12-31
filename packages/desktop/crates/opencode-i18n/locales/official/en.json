@@ -483,7 +483,7 @@
   "error.page.description.status": "The server returned an HTTP {{status}} response.",
   "error.page.details.label": "Error Details",
   "error.page.report.discord": "on Discord",
-  "error.page.report.prefix": "Please report this error to the OpenCode team",
+  "error.page.report.prefix": "Please report this error to Luminous Labs Intelligence",
   "error.page.title": "Something went wrong",
   "error.page.title.status": "Server request failed",
   "error.page.version": "Version: {{version}}",

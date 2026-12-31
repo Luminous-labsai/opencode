@@ -1,7 +1,7 @@
 [package]
 name = "opencode-rune-setup"
 version = "0.0.1"
-description = "OpenCode (Rune)'s Windows setup: one click installs the app for the user, with no administrator"
+description = "Veiora Desktop Windows setup by Luminous Labs Intelligence: one click installs for the user, no administrator"
 edition.workspace = true
 license.workspace = true
 
