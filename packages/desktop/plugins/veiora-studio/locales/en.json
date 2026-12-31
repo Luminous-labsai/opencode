@@ -1,0 +1,6 @@
+{
+  "command.title": "Veiora Studio: Toggle panel",
+  "command.description": "Open the Veiora game-development studio dashboard (/veiora)",
+  "category.studio": "Veiora",
+  "panel.title": "Veiora Studio"
+}

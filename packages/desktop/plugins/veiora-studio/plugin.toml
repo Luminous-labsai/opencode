@@ -1,0 +1,7 @@
+#:schema ../plugin.schema.json
+id = "veiora-studio"
+name = "Veiora Studio"
+version = "1.0.0"
+contract = "1.15"
+description = "Veiora game-development studio panel: stack status, specialist agents, RAG reference, and Blender/UE5/Unity starter prompts"
+entry = "init.js"
