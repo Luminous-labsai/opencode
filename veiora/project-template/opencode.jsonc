@@ -16,7 +16,7 @@
       }
     }
   },
-  // Lean 3-tool MCP server wrapping Luminous-Labs/Veiora-RAG-v1 + invariants + headless Blender
+  // Core MCP servers: RAG + invariants + Blender runner, and 3D/texture/SFX/voice asset orchestrator
   "mcp": {
     "veiora-tools": {
       "type": "local",
@@ -26,6 +26,11 @@
         "HF_TOKEN": "{env:HF_TOKEN}",
         "VEIORA_RAG_REPO": "Luminous-Labs/Veiora-RAG-v1"
       }
+    },
+    "veiora-assets": {
+      "type": "local",
+      "command": ["python", "./veiora/asset_tools_mcp.py"],
+      "enabled": true
     }
   }
 }
